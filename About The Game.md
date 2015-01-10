@@ -1,7 +1,3 @@
-## In Brief
-
-*Here's Your Fuckin' Papers* is like *Papers, Please* from the other side of the counter: as the poor hapless person having to keep up with visa requirements to enter any country. Through minigames and ever-changing requirements the player gets a sense of the arduousness of the visa process - one faced by many populations worldwide without much attention or understanding.
-
 ## Background
 
 The visa process is long, arduous, and pointless in a lot of ways. You get asked tons of invasive and pointless questions (such as "have you ever committed a genocide?") that don't seem to have any relationship to reality. You have to fulfil arbitrary requirements (that change randomly all the time), have to keep up with mounds of paperwork, and have to pay time, money, and sanity to get it all together. 
