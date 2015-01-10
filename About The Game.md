@@ -1,5 +1,3 @@
-# Here's Your Fuckin' Papers
-
 ## In Brief
 
 *Here's Your Fuckin' Papers* is like *Papers, Please* from the other side of the counter: as the poor hapless person having to keep up with visa requirements to enter any country. Through minigames and ever-changing requirements the player gets a sense of the arduousness of the visa process - one faced by many populations worldwide without much attention or understanding.
