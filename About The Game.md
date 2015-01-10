@@ -19,6 +19,3 @@ The closest game (or overall pop cultural artifact) that has presented the visa 
 *Papers, Please* does give a very good sense of the overwhelming feeling of keeping up with entry requirements, and demonstrates the various ways and reasons people migrate. However, its focus is on the Immigration official, working on behalf of The Man, who does not reward you for compassion or mercy but rather for how closely you follow the rules. 
 
 One of our team members (Creatrix Tiara), who has dealt with a lifetime of immigration bureaucracy, felt that the game both cut too close to home and forced her to sympathize with an entity that usually has given her much grief and harm. *Here's Your Fuckin' Papers*, created at the GXDev Game Jam 2015, is an attempt at portraying what it feels like to be on the other side of the counter - a side Tiara knows all too well.
-
-## Gameplay Structure
-
